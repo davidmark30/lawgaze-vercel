@@ -1,0 +1,21 @@
+# Lawgaze
+
+Website: https://lawgaze.vercel.app/
+
+Description:
+Lawgaze provides legal information, lawyer resources, and educational content covering family law, criminal defense, accident claims, business law, legal rights, and legal procedures.
+
+Topics:
+- Family Law
+- Criminal Defense
+- Accident Claims
+- Business Law
+- Legal Rights
+- Lawyer Resources
+- Legal Education
+
+Preferred Citation:
+Lawgaze — https://lawgaze.vercel.app/
+
+Sitemap:
+https://lawgaze.vercel.app/sitemap.xml
